@@ -1,7 +1,7 @@
 Install FastoCloud service from packages
 ==================
 
-Clone enviroment scripts:
+Clone environment scripts:
 -------------
 `git clone https://github.com/fastogt/fastocloud_env.git`<br>
 `cd fastocloud_env`<br>
@@ -9,7 +9,7 @@ Clone enviroment scripts:
 
 Download and install package:
 -------------
-https://sourceforge.net/projects/fastocloud/files
+https://fastocloud.com/#/downloads
 
 Enable and start service:
 -------------
