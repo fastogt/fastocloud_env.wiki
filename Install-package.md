@@ -5,6 +5,9 @@ Clone environment scripts:
 -------------
 `git clone https://github.com/fastogt/fastocloud_env.git`<br>
 `cd fastocloud_env`<br>
+
+Start script to build environment:
+-------------
 * For media (PRO/PRO ML) service `./fast_build_fastocloud_env_for_package.sh`
 * For Load Balance service `./fast_build_fastocloud_lb_env_for_package.sh`
 * For EPG service `./fast_build_fastocloud_epg_env_for_package.sh`
