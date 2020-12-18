@@ -13,7 +13,7 @@ Download and install package:
 -------------
 https://fastocloud.com/#/downloads
 
-Enable and start service:
+Enable and start media service:
 -------------
 `systemctl enable fastocloud`<br>
 `systemctl start fastocloud`<br>
