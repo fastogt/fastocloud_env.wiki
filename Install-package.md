@@ -16,6 +16,15 @@ https://fastocloud.com/#/downloads
 Enable and start media service:
 -------------
 `systemctl enable fastocloud`<br>
-`systemctl start fastocloud`<br>
-or for old service:<br>
-`service fastocloud start`
+`systemctl start fastocloud`
+
+Enable and start Load Balance service:
+-------------
+`systemctl enable fastocloud_load_balance`<br>
+`systemctl start fastocloud_load_balance`
+
+
+Enable and start EPG service:
+-------------
+`systemctl enable fastocloud_epg`<br>
+`systemctl start fastocloud_epg`
