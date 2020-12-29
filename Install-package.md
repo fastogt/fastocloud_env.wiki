@@ -12,6 +12,14 @@ Start script to build environment:
 * For Load Balance service `./fast_build_fastocloud_lb_env_for_package.sh`
 * For EPG service `./fast_build_fastocloud_epg_env_for_package.sh`
 
+Request a license key:
+-------------
+`request_fastogt_license_key --email <email> --license_key $(license_gen) --project fastocloud`
+
+**Where `<email>` your email for verification**
+
+**Note:** if you have `Request failed, status code: 400, error: Client not found` use `license_gen --machine-id`
+
 Download and install package:
 -------------
 https://fastocloud.com/#/downloads
