@@ -24,7 +24,7 @@ Download and install package:
 -------------
 https://fastocloud.com/#/downloads
 
-Enable and start media(Community/PRO/PRO ML) service:
+Enable and start media(Community/PRO/ML) service:
 -------------
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
