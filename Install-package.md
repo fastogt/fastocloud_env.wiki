@@ -8,7 +8,7 @@ Clone environment scripts:
 
 Start script to build environment:
 -------------
-* For media (Community/PRO/PRO ML) service `./fast_build_fastocloud_env_for_package.sh`
+* For media (Community/PRO/ML) service `./fast_build_fastocloud_env_for_package.sh`
 * For Load Balance service `./fast_build_fastocloud_lb_env_for_package.sh`
 * For EPG service `./fast_build_fastocloud_epg_env_for_package.sh`
 
