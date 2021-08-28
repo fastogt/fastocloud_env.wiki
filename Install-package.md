@@ -39,3 +39,5 @@ Enable and start EPG service:
 -------------
 `systemctl enable fastocloud_epg`<br>
 `systemctl start fastocloud_epg`
+
+After that you need to setup [Frontend/Backend](https://github.com/fastogt/fastocloud_admin) or [API](https://gitlab.com/fastogt/gofastocloud_backend) for managing this service.
