@@ -14,7 +14,7 @@ Start script to build environment:
 
 Request a license key:
 -------------
-`request_fastogt_license_key --email <email> --license_key $(license_gen) --project <project>`
+[FastoGT license server](https://license.fastogt.com)
 
 **Where `<email>` your email for verification**
 **Where `<project>` can be (fastocloud or fastocloud_pro or fastocloud_pro_ml or fastocloud_load_balance or fastocloud_load_balance)**
