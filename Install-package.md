@@ -14,12 +14,7 @@ Start script to build environment:
 
 Request a license key:
 -------------
-[FastoGT license server](https://license.fastogt.com)
-
-**Where `<email>` your email for verification**
-**Where `<project>` can be (fastocloud or fastocloud_pro or fastocloud_pro_ml or fastocloud_load_balance or fastocloud_load_balance)**
-
-**Note:** if you have `Request failed, status code: 400, error: Client not found` use `license_gen --machine-id`
+[FastoGT license server](https://github.com/fastogt/fastocloud_docs/wiki/Request-license-key)
 
 Download and install package:
 -------------
