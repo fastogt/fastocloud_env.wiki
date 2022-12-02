@@ -9,8 +9,6 @@ Clone environment scripts:
 Start script to build environment:
 -------------
 * For media (Community/PRO/ML) service `./fast_build_fastocloud_env_for_dev.sh`
-* For Load Balance service `./fast_build_fastocloud_lb_env_for_package.sh`
-* For EPG service `./fast_build_fastocloud_epg_env_for_package.sh`
 
 Request a license key:
 -------------
@@ -24,16 +22,5 @@ Enable and start media(Community/PRO/ML) service:
 -------------
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
-
-Enable and start Load Balance service:
--------------
-`systemctl enable fastocloud_load_balance`<br>
-`systemctl start fastocloud_load_balance`
-
-
-Enable and start EPG service:
--------------
-`systemctl enable fastocloud_epg`<br>
-`systemctl start fastocloud_epg`
 
 ### After that you need to setup [FastoCloud API](https://fastocloud.com/#/downloads) for managing this service.
