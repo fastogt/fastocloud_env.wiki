@@ -23,4 +23,4 @@ Enable and start media(Community/PRO/ML) service:
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
 
-### After that you need to setup [FastoCloud API](https://fastocloud.com/#/downloads) for managing this service.
+### After that you need to setup [FastoCloud API](https://gitlab.com/fastogt/gofastocloud_backend) for managing this service.
