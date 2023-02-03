@@ -18,7 +18,7 @@ Download and install package:
 -------------
 https://fastocloud.com/downloads.html
 
-Config example(Community **/etc/fastocloud.conf**) service:
+Config example (Community /etc/fastocloud.conf) service:
 -------------
 ```
 [settings]
@@ -44,7 +44,7 @@ pyfastostream_path=/usr/local/bin/pyfastostream
 files_ttl=604800
 ```
 
-Enable and start media(Community/PRO/ML) service:
+Enable and start media (Community/PRO/ML) service:
 -------------
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
