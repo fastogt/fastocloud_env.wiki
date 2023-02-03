@@ -44,6 +44,45 @@ pyfastostream_path=/usr/local/bin/pyfastostream
 files_ttl=604800
 ```
 
+Config example (PRO/ML /etc/fastocloud_pro.conf|/etc/fastocloud_pro_ml.conf) service:
+-------------
+```
+log_path: ~/fastocloud_pro.log
+log_level: DEBUG
+host: 127.0.0.1:6317
+alias: you.crocott.com
+
+hls_host: https://[::]:8000
+vods_host: http://0.0.0.0:7000
+cods_host: http://0.0.0.0:6000
+
+hls_dir: ~/streamer/hls
+vods_dir: ~/streamer/vods
+cods_dir: ~/streamer/cods
+timeshifts_dir: ~/streamer/timeshifts
+feedback_dir: ~/streamer/feedback
+proxy_dir: ~/streamer/proxy
+data_dir: ~/streamer/data
+
+cods_ttl: 600
+pyfastostream_path: /usr/local/bin/pyfastostream
+files_ttl: 604800
+report_node_stats: 10
+
+hls_nodes:
+  - host: https://[::]:8055
+
+vods_nodes:
+  - host: http://0.0.0.0:7055
+
+cods_nodes:
+  - host: http://0.0.0.0:6055
+
+https:
+  key: /etc/letsencrypt/live/you.crocott.com/privkey.pem
+  cert: /etc/letsencrypt/live/you.crocott.com/fullchain.pem
+```
+
 Enable and start media (Community/PRO/ML) service:
 -------------
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
