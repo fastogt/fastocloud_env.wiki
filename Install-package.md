@@ -18,7 +18,7 @@ Download and install package:
 -------------
 https://fastocloud.com/downloads.html
 
-Config example (Community /etc/fastocloud.conf) service:
+Config example (Community `/etc/fastocloud.conf`) service:
 -------------
 ```
 [settings]
@@ -44,7 +44,7 @@ pyfastostream_path=/usr/local/bin/pyfastostream
 files_ttl=604800
 ```
 
-Config example (PRO/ML /etc/fastocloud_pro.conf|/etc/fastocloud_pro_ml.conf) service:
+Config example (PRO/ML `/etc/fastocloud_pro.conf` `/etc/fastocloud_pro_ml.conf`) service:
 -------------
 ```
 log_path: ~/fastocloud_pro.log
