@@ -18,7 +18,7 @@ Download and install package:
 -------------
 https://fastocloud.com/downloads.html
 
-Config example (Community `/etc/fastocloud.conf`) service:
+Config example (COM`/etc/fastocloud.conf`) service:
 -------------
 ```
 [settings]
