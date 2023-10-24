@@ -83,7 +83,7 @@ https:
   cert: /etc/letsencrypt/live/you.crocott.com/fullchain.pem
 ```
 
-Enable and start media (Community/PRO/ML) service:
+Enable and start media (COM/PRO/ML) service:
 -------------
 `systemctl enable fastocloud|fastocloud_pro|fastocloud_pro_ml`<br>
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
