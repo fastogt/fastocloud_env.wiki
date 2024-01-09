@@ -90,4 +90,4 @@ Enable and start media (COM/PRO/ML) service:
 
 ### After that you need to setup [FastoCloud Backend API](https://fastocloud.com/downloads.html) for managing this service.
 
-### P.S If you setup by self we not provide WARRANTY that soft will work properly. Our company provide paid setup via SSH.
+### P.S If you setup by self we not provide WARRANTY that soft will work properly. Our company provide paid setup via SSH or Anydesk like softwares.
