@@ -92,13 +92,7 @@ For managment **FastoCloud** nodes can be used:
 - [**UI**](https://gitlab.com/fastocloud/wsfastocloud)
 - [**API**](https://fastogt.stoplight.io/docs/fastocloud-api/6dbac8c0c0a0f-fasto-cloud-community-pro-ml-versions)
 
-### [FastoCloud Backend API](https://fastocloud.com/downloads.html) for managing this service.
-```
-wget https://api.fastogt.com/api/static/downloads/gofastocloud_backend/linux/gofastocloud_backend-1.30.0-x86_64-04116514.deb
-dpkg -i gofastocloud_backend-1.30.0-x86_64-04116514.deb
-systemctl enable gofastocloud_backend
-systemctl start gofastocloud_backend
-```
+### [Install UI](https://gitlab.com/fastocloud/wsfastocloud/-/wikis/Installation-on-clean-machine) for managing this service.
 
 
 ### P.S If you setup by self we not provide WARRANTY that soft will work properly. Our company provide paid setup via SSH or Anydesk like softwares.
