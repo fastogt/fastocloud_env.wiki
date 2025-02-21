@@ -89,10 +89,10 @@ Enable and start media (COM/PRO/ML) service:
 `systemctl start fastocloud|fastocloud_pro|fastocloud_pro_ml`
 
 For managment **FastoCloud** nodes can be used:
-- [**FastoCloud ONE**](https://gitlab.com/fastocloud/wsfastocloud)
 - [**API**](https://fastogt.stoplight.io/docs/fastocloud-api/6dbac8c0c0a0f-fasto-cloud-community-pro-ml-versions)
+- [**FastoCloud ONE**](https://gitlab.com/fastocloud/wsfastocloud)
 
-### [Install FastoCloud ONE](https://gitlab.com/fastocloud/wsfastocloud/-/wikis/FastoCloud%20ONE%20for%20developers) for managing this service.
+### Install [FastoCloud ONE](https://gitlab.com/fastocloud/wsfastocloud/-/wikis/FastoCloud%20ONE%20for%20developers) for managing this service.
 
 
 ### P.S If you setup by self we not provide WARRANTY that soft will work properly. Our company provide paid setup via SSH or Anydesk like softwares.
