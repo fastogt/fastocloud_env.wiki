@@ -31,11 +31,14 @@ This downloads `mcp-api` and `mcp-infra` into `~/.claude/mcp/` and writes `~/.cl
 **Option 2 — build from source (Go 1.25+):**
 
 ```bash
-git clone https://gitlab.com/fastogt/fastocloud_ott.git
-cd fastocloud_ott/mcp
-cd api   && go build -o ~/.claude/mcp/mcp-api .
-cd ../infra && go build -o ~/.claude/mcp/mcp-infra .
+git clone https://gitlab.com/fastogt/fastocloud_ott/mcp.git
+cd mcp
+mkdir -p ~/.claude/mcp
+cd api   && go mod tidy && go build -o ~/.claude/mcp/mcp-api   . && cd ..
+cd infra && go mod tidy && go build -o ~/.claude/mcp/mcp-infra .
 ```
+
+> `go mod tidy` is required: `go.sum` is intentionally not committed, so dependencies must be resolved on the build machine.
 
 Then add to `~/.claude/settings.json` (or a project-local `.mcp.json`):
 
