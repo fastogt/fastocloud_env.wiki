@@ -124,6 +124,30 @@ sudo systemctl status fastocloud_pro
 sudo journalctl -u fastocloud_pro -f
 ```
 
+Hardware acceleration (optional)
+-------------
+For Intel Arc, recent iGPUs (iGen11+), or any libva-backed encoder, set the VAAPI driver in the systemd unit. Run `sudo systemctl edit fastocloud_pro` and add:
+
+```ini
+[Service]
+Environment="LIBVA_DRIVER_NAME=iHD"
+```
+
+Then `sudo systemctl daemon-reload && sudo systemctl restart fastocloud_pro`. The drop-in survives package upgrades.
+
+Quick sanity check from the host:
+
+```bash
+LIBVA_DRIVER_NAME=iHD vainfo | grep -E "VAEntrypointEnc|AV1"
+```
+
+Per-stream env vars (e.g. routing one stream to `iHD` and another to `i965` on a mixed-GPU box) are also supported via the admin UI's "Environment variables" section in the stream edit form. Daemon applies them in the child process for that stream only.
+
+For AV1 livestreaming over HLS:
+* Pick **`VA.AV1`** as the video codec in the admin UI.
+* Pick **`CMAF (fMP4)`** as the HLS sink type — classic MPEG-TS HLS can't carry AV1.
+* Modern Safari (17+), Chrome/Edge/Firefox via MSE, ExoPlayer 2.18+ all decode this.
+
 Manage the service
 -------------
 * **API:** https://fastogt.stoplight.io/docs/fastocloud-api/
