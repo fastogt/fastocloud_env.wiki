@@ -28,7 +28,7 @@ The wrapper script will:
 You can also call `./build_env.py` directly to pass build flags:
 
 ```bash
-sudo ./build_env.py --hostname yours.example.com --with-nvidia --with-gst-rs-plugins
+sudo ./build_env.py --hostname yours.example.com --with-nvidia
 ```
 
 Build flags
@@ -64,7 +64,7 @@ Defaults are tuned for a typical PRO/ML server. Override with `--with-X` / `--wi
 | `--with-ndi` | off | NewTek NDI |
 | `--with-gst-fastoml` | off | gst-fastoml plugin (needs `--with-fastoml`) |
 | `--with-gst-awss3` | off | AWS S3 GStreamer plugin (needs `--with-aws`) |
-| `--with-gst-rs-plugins` | off | Rust plugins (NDI + WebRTC-HTTP whip/whep). Installs `cargo-c 0.9.29` first. |
+| `--with-gst-rs-plugins` | **on** | Rust plugins from `gst-plugins-rs`. Installs latest `cargo-c`. Provides: NDI (`ndisrc`/`ndisink`), WebRTC-HTTP (`whipsink`/`whepsrc`), ISO BMFF muxers (`cmafmux`/`isofmp4mux`/`mp4mux` — required for AV1 over HLS), and HLS sinks (`hlssink3`/`hlscmafsink`). Disable with `--without-gst-rs-plugins`. |
 | `--with-gst-cef` | off | `cefsrc` GStreamer element |
 
 Bulk groups (override the per-package defaults):
@@ -103,11 +103,22 @@ sudo ./build_env.py --hostname ml.mycompany.com \
   --with-fastoml --with-gst-fastoml --with-opencv
 ```
 
-**WebRTC (whip/whep) + AWS S3:**
+**AWS S3 (Rust gst-plugins are on by default):**
 ```bash
 sudo ./build_env.py --hostname media.mycompany.com \
-  --with-gst-rs-plugins --with-aws --with-gst-awss3
+  --with-aws --with-gst-awss3
 ```
+
+**Intel Arc / iGen11+ for AV1 livestreaming:**
+```bash
+sudo ./build_env.py --hostname media.mycompany.com \
+  --with-libva --with-vaapi
+```
+Then in the systemd unit (or per-stream `env` field in the admin UI):
+```
+Environment="LIBVA_DRIVER_NAME=iHD"
+```
+The default-on Rust plugins ship `cmafmux` + `hlscmafsink` which carry AV1 in fragmented-MP4 HLS segments. Classic MPEG-TS HLS cannot.
 
 **Web embedding (CEF / WPE):**
 ```bash
